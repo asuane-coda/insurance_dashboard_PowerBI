@@ -1,6 +1,6 @@
 # Car Insurance Dashboard with Microsoft PowerBI
 
-![Dashboard Design](/images/InsuranceDashboardDesign.PNG)
+![Dashboard Design](InsuranceDashboard.PNG)
 ## Introduction
 
 This project presents an **Insurance Risk & Claims Analysis** dashboard to provide data-driven insights that help *insurance companies* understand claim behaviour, identify high-risk segments, optimize pricing and underwriting decisions and improve risk management strategies. The dashboard analyzes car insurance claims across multiple dimensions such as vehicle usage, car make, coverage zones, demographics, education level, and time.
